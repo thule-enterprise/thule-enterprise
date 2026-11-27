@@ -20,10 +20,10 @@ I progetti sono concepiti affinché l'elaborazione locale deterministica e le fo
 
 ## Ecosistema e Repository
 
-*In arrivo:* i repository pubblici e le relative risorse sono in fase di preparazione per il rilascio iniziale. Una volta pubblicati, ciascun progetto del profilo disporrà di un repository dedicato con documentazione specifica, istruzioni di compilazione e note di rilascio:
+I repository pubblici e le relative risorse sono in fase di preparazione per il rilascio iniziale. Una volta pubblicati, ciascun progetto del profilo disporrà di un repository dedicato con documentazione specifica, istruzioni di compilazione e note di rilascio:
 
-- **`shared-core`** — La libreria condivisa alla base della suite (orchestrazione multi-motore OCR, ricostruzione spaziale del layout, dataset JSON per la correzione ortografica e plugin nativi di piattaforma come `windows_ocr_plugin`).
-- **`thule-scan-food`** *(Thule Scan: Food)* — Applicazione multipiattaforma sviluppata in Flutter per l'analisi delle etichette alimentari e da dispensa tramite euristiche locali, interrogazione dei codici a barre su Open Food Facts e analisi opzionale con Vision Language Models.
+- [Shared core](https://github.com/thule-enterprise/shared-core) — La libreria condivisa alla base della suite (orchestrazione multi-motore OCR, ricostruzione spaziale del layout, dataset JSON per la correzione ortografica e plugin nativi di piattaforma come `windows_ocr_plugin`).
+- [Thule Scan: Food](https://github.com/thule-enterprise/thule-scan-food) — Applicazione multipiattaforma sviluppata in Flutter per l'analisi delle etichette alimentari e da dispensa tramite euristiche locali, interrogazione dei codici a barre su Open Food Facts e analisi opzionale con Vision Language Models.
 
 *(Ulteriori applicazioni e moduli dedicati a domini specifici verranno aggiunti a questo elenco man mano che raggiungeranno il rilascio pubblico.)*
 

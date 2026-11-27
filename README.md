@@ -20,10 +20,10 @@ Our projects are designed so that deterministic local processing and verifiable 
 
 ## Ecosystem & Repositories
 
-*Coming soon:* the public repositories and accompanying resources are being prepared for initial release. Once published, each project under the profile will have its own dedicated repository with specific documentation, build instructions, and release notes:
+The public repositories and accompanying resources are being prepared for initial release. Once published, each project under the profile will have its own dedicated repository with specific documentation, build instructions, and release notes:
 
-- **`shared-core`** — The shared foundational library powering the suite (multi-engine OCR orchestration, spatial layout reconstruction, JSON spell-checking datasets, and native platform plugins such as `windows_ocr_plugin`).
-- **`thule-scan-food`** *(Thule Scan: Food)* — Cross-platform Flutter application for inspecting food and pantry labels via local heuristics, barcode lookup on Open Food Facts, and optional Vision Language Model analysis.
+- [Shared core](https://github.com/thule-enterprise/shared-core) — The shared foundational library powering the suite (multi-engine OCR orchestration, spatial layout reconstruction, JSON spell-checking datasets, and native platform plugins such as `windows_ocr_plugin`).
+- [Thule Scan: Food](https://github.com/thule-enterprise/thule-scan-food) — Cross-platform Flutter application for inspecting food and pantry labels via local heuristics, barcode lookup on Open Food Facts, and optional Vision Language Model analysis.
 
 *(Additional applications and domain-specific modules will be listed here as they reach public release.)*
 
